@@ -1,0 +1,11 @@
+{
+  "name": "gis-frontend",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0"
+  },
+  "dependencies": {
+    "vite": "^5.0.0",
+    "@arcgis/map-components": "^4.34.0"
+  }
+}
